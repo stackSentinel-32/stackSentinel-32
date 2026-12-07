@@ -10,10 +10,10 @@ IIITDM Jabalpur (2024–2028)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-madheshiya-62aa78340/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/piyushmadheshiya)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:piyushsmmadheshiya08@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:piyushmadheshiyawork@gmail.com)
 [![Repositories](https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/stackSentinel-32?tab=repositories)
 
-[![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/optimus_sm_08)
+<!--[![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?style=flat-square&logo=codeforces&logoColor=white)](https://codeforces.com/profile/optimus_sm_08)-->
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/codo_demono)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/optimus_sm_08)
 [![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Piyushsm08)
