@@ -184,25 +184,6 @@ A full-stack platform integrating air quality, weather, UV, pollen, and water-qu
 
 ---
 
-## 🚀 More Engineering Projects
-
-| Project | Description | Technologies |
-|:---|:---|:---|
-| [**Rime Voice**](https://github.com/stackSentinel-32/Rime-Voice) | Interruption-aware voice agent with turn versioning, stale-result rejection, and tested orchestration | FastAPI, Redis, PostgreSQL, Rime, Groq |
-| [**HawkEye Traffic Vision**](https://github.com/stackSentinel-32/HawkEye-Traffic-Vision) | Edge-to-cloud traffic violation detection with object tracking, license plate recognition, and real-time dashboards | YOLOv8, ByteTrack, EasyOCR, React |
-| [**Geospatial Traffic Forecasting**](https://github.com/stackSentinel-32/geo-spatial-traffic-forecasting-Flipkart-gridlock2.0) | Spatial-temporal feature engineering, gradient boosting, and hyperparameter optimization for traffic demand prediction | CatBoost, LightGBM, Optuna |
-| [**Fragment Fuse**](https://github.com/stackSentinel-32/fragment-fuse) | Multi-source business entity resolution using inverted-index candidate blocking and pairwise classification | RapidFuzz, LightGBM, Python |
-| [**Rank or Die**](https://github.com/stackSentinel-32/rank-or-die) | Large-scale candidate ranking using keyword, TF-IDF, semantic retrieval, and reciprocal rank fusion | NLP, Embeddings, Docker |
-| [**Asphalt Fury**](https://github.com/stackSentinel-32/asphalt-fury) | Browser-based 3D endless runner featuring procedural environments, dynamic audio, and gameplay mechanics | Three.js, JavaScript, Web Audio |
-
-<div align="center">
-
-[![Explore Repositories](https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/stackSentinel-32?tab=repositories)
-
-</div>
-
----
-
 ## 💼 Experience & Education
 
 ### Scale AI — AI Trainer & Data Annotator
@@ -252,7 +233,7 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
-
+![Java](https://shields.io)
 </p>
 
 ### Machine Learning & Deep Learning
@@ -281,7 +262,6 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 ![Biopython](https://img.shields.io/badge/Biopython-009688?style=for-the-badge)
 ![SimpleITK](https://img.shields.io/badge/SimpleITK-0078D4?style=for-the-badge)
 ![VoxelMorph](https://img.shields.io/badge/VoxelMorph-512DA8?style=for-the-badge)
-![SHAP](https://img.shields.io/badge/SHAP-E91E63?style=for-the-badge)
 
 </p>
 
@@ -303,13 +283,9 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 <p align="center">
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
-
 </p>
 
 ### Cloud, DevOps & MLOps
@@ -320,7 +296,6 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 ![AWS](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
