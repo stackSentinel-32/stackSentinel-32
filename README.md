@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # Piyush Madheshiya
@@ -40,6 +39,18 @@ I enjoy working on the parts that are easy to overlook: how data is split, how m
 
 ---
 
+## Open Source Contributions
+
+**Merged upstream contributions**
+
+| Pull request | Contribution |
+| --- | --- |
+| [skpro #1415](https://github.com/sktime/skpro/pull/1415) | Replaced approximate Geometric distribution energy calculations with closed-form, vectorized computations. |
+| [skpro #1414](https://github.com/sktime/skpro/pull/1414) | Implemented the Arcsine distribution using SciPy, with parameter validation and numerical tests. |
+| [sktime #12403](https://github.com/sktime/sktime/pull/12403) | Added reproducible usage examples for the LCSS time-series transformer. |
+
+---
+
 ## 🔬 Research & Featured Projects
 
 <table>
@@ -50,16 +61,20 @@ I enjoy working on the parts that are easy to overlook: how data is split, how m
 
 <b>3D Multi-Modal Deformable Medical Image Registration</b>
 
-CT-to-MRI alignment using a VoxelMorph 3D U-Net, differentiable spatial transformations, and GPU-accelerated inference.
+CT-to-MRI brain alignment using a VoxelMorph 3D U-Net, differentiable spatial transformations, and GPU-accelerated inference.
 
 <b>Key Results</b>
 
 <ul>
-<li>Dice similarity: <b>0.9953</b></li>
-<li>36 held-out SynthRad 2023 test subjects</li>
-<li>Approximately 50 ms model inference</li>
+<li>Mean brain-mask Dice: <b>0.9953 ± 0.0025</b> (v2), up from 0.965 (v1)</li>
+<li><b>36 held-out</b> SynthRad 2023 test subjects from 180 total</li>
+<li>Approximately <b>50 ms</b> GPU model inference</li>
 <li>Memory-mapped data loading and mixed-precision training</li>
 </ul>
+
+<sub>Research use only; evaluated on brain CT–MRI data, not clinically validated.</sub>
+
+<br><br>
 
 <code>PyTorch</code> <code>CUDA</code> <code>VoxelMorph</code> <code>SimpleITK</code> <code>3D U-Net</code>
 
@@ -75,38 +90,41 @@ Combines protein language models, evolutionary conservation, structural informat
 <b>Key Results</b>
 
 <ul>
-<li><b>89% functional precision@10</b></li>
-<li>63.71% random expectation</li>
-<li>20 held-out proteins from ProteinGym</li>
-<li>Leave-One-Protein-Out evaluation</li>
-<li>Interactive mutation visualization</li>
+<li><b>89.5% functional precision@10</b> vs. 63.7% random (Ridge + ESM-2 650M)</li>
+<li>Mean Spearman correlation: <b>0.496</b></li>
+<li><b>20 held-out ProteinGym proteins</b> with leave-one-protein-out cross-validation</li>
+<li>Interactive mutation visualization and ranking</li>
 </ul>
+
+<sub>Retrospective benchmark; functional hits measure tolerance, not guaranteed improvement.</sub>
+
+<br><br>
 
 <code>ESM-2</code> <code>AlphaFold</code> <code>ProteinGym</code> <code>PyTorch</code> <code>Streamlit</code>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
 <h3>🧪 <a href="https://github.com/stackSentinel-32/lncRNA-Alzheimers-Biomarkers">lncSignal-AD</a></h3>
 
-<b>Computational Genomics & Alzheimer's Biomarker Discovery</b>
+<b>Exploratory Alzheimer's Biomarker Research</b>
 
-An exploratory research pipeline investigating long non-coding RNAs as potential biomarkers for Alzheimer's disease.
+A reproducible research pipeline investigating long non-coding RNAs as potential biomarkers for Alzheimer's disease across blood and brain datasets.
 
 <b>Key Results</b>
 
 <ul>
-<li><b>1,593 samples</b> across four GEO datasets</li>
-<li>342 shared blood lncRNA genes</li>
-<li>4,811 annotated brain lncRNAs</li>
-<li>1,067 AD-associated brain lncRNAs</li>
-<li>Internal ROC-AUC: 0.7017</li>
+<li><b>1,593 profiles</b> inventoried across four GEO datasets, including 587 sealed external profiles</li>
+<li>342 shared blood lncRNA genes with 349 identical validated probe sequences</li>
+<li>4,811 annotated brain lncRNA genes; <b>1,067 of 2,157 tested</b> associated with AD at BH FDR &lt; 5%</li>
+<li>Internal <b>ROC-AUC: 0.7017</b> (chip-separated nested CV, 273 discovery samples)</li>
 </ul>
 
-Independent external validation and blood biomarker replication remain unresolved.
+<sub>No blood discovery probe passed the replication FDR threshold; independent external validation remains blocked.</sub>
+
+<br><br>
 
 <code>PyDESeq2</code> <code>scikit-learn</code> <code>SHAP</code> <code>Bioinformatics</code>
 
@@ -122,36 +140,41 @@ A document-scoped RAG system with authorized retrieval, asynchronous indexing, b
 <b>Key Results</b>
 
 <ul>
-<li><b>94% reduction</b> in median indexing latency</li>
-<li>533 ms → 33 ms upload-to-searchable latency across nine warm synthetic report uploads</li>
-<li>Event-driven background workers</li>
-<li>Page-level source verification</li>
+<li><b>93.8% reduction</b> in median upload-to-searchable latency (533 ms → 33 ms)</li>
+<li>First report searchable in <b>229 ms</b> (previously 715 ms)</li>
+<li>Event-driven background workers and page-level source verification</li>
 <li>Multiple LLM provider integrations</li>
 </ul>
+
+<sub>Local benchmark on synthetic PDFs; median based on nine warm uploads. Not live LLM latency.</sub>
+
+<br><br>
 
 <code>FastAPI</code> <code>ChromaDB</code> <code>MongoDB</code> <code>Groq</code> <code>Ollama</code>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
 <h3>⚡ <a href="https://github.com/stackSentinel-32/fraud-stream">FraudStream</a></h3>
 
-<b>Real-Time Fraud Detection & ML Monitoring</b>
+<b>Real-Time Fraud Detection &amp; Inference Monitoring</b>
 
-An end-to-end event-driven fraud detection system combining supervised classification, anomaly detection, and real-time monitoring.
+An event-driven fraud detection system combining supervised classification, anomaly detection, and real-time monitoring.
 
-<b>Key Features</b>
+<b>Key Results &amp; Features</b>
 
 <ul>
-<li>6.3 million transaction PaySim dataset</li>
-<li>Apache Kafka streaming architecture</li>
-<li>LightGBM and Isolation Forest</li>
-<li>Inference latency and drift monitoring</li>
-<li>Dockerized AWS EC2 deployment</li>
+<li><b>6.3 million</b> simulated transactions from the PaySim dataset</li>
+<li>Reported LightGBM <b>ROC-AUC ≈ 0.99</b> and PR-AUC ≈ 0.72</li>
+<li>Reported fraud recall ≈ 90% at threshold 0.5</li>
+<li>Kafka streaming, Isolation Forest, inference latency and drift monitoring, and Dockerized AWS EC2 deployment</li>
 </ul>
+
+<sub>Repository-reported results on a simulated financial transaction dataset.</sub>
+
+<br><br>
 
 <code>Kafka</code> <code>LightGBM</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>AWS</code>
 
@@ -160,21 +183,24 @@ An end-to-end event-driven fraud detection system combining supervised classific
 
 <h3>🌍 <a href="https://github.com/stackSentinel-32/LifeCheckAi">LifeCheck AI</a></h3>
 
-<b>Real-Time Environmental Safety Intelligence</b>
+<b>Environmental Risk Intelligence for Indian Cities</b>
 
-A full-stack platform integrating air quality, weather, UV, pollen, and water-quality information into location-aware environmental safety guidance.
+A full-stack dashboard combining regional groundwater estimates, air quality, outdoor conditions, maps, alerts, and a grounded AI assistant.
 
-<b>Key Features</b>
+<b>Key Results &amp; Features</b>
 
 <ul>
-<li>CPCB-based water-quality classification</li>
-<li>Random Forest prediction pipeline</li>
-<li>Environmental risk assessment</li>
-<li>Streaming AI assistant</li>
-<li>Multi-provider LLM fallback</li>
+<li><b>108,511</b> historical groundwater samples cleaned into an offline feature store covering <b>20,127 borewells</b> across 31 states/UTs</li>
+<li>LightGBM PM2.5 correction evaluated on 320,987 hourly records across 24 cities</li>
+<li>PM2.5 temporal MAE reduced by <b>24.6%</b> (26.04 → 19.62 µg/m³)</li>
+<li>Leave-one-city-out spatial CV MAE reduced by <b>14.7%</b> (25.92 → 22.10 µg/m³)</li>
 </ul>
 
-<code>Next.js</code> <code>FastAPI</code> <code>Random Forest</code> <code>SpaceTimeDB</code>
+<sub>Regional model estimates and benchmark results; not a substitute for site-specific water testing.</sub>
+
+<br><br>
+
+<code>Next.js</code> <code>FastAPI</code> <code>LightGBM</code> <code>Parquet</code> <code>Leaflet</code>
 
 </td>
 </tr>
@@ -184,16 +210,7 @@ A full-stack platform integrating air quality, weather, UV, pollen, and water-qu
 
 ---
 
-## 💼 Experience & Education
-
-### Scale AI — AI Trainer & Data Annotator
-
-**Freelance · May 2026 – June 2026**
-
-- Multimodal data evaluation, exploratory data analysis, and statistical error analysis.
-- Data quality assessment and identification of edge-case distributions.
-- Development of evaluation pipelines and standardized scoring rubrics.
-- Comparative performance analysis and data governance.
+## 🎓 Education
 
 ### University of Tokyo — GCI World 2026
 
@@ -207,6 +224,10 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 
 2024–2028
 
+### NPTEL — Data Analytics with Python
+
+**IIT Roorkee · Online Course**
+
 ---
 
 ## 🏆 Achievements & Certifications
@@ -218,7 +239,6 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 | 🌍 **Kaggle Titanic ML Competition** | Top 6% globally among 22,000+ participants |
 | 💻 **Codeforces** | Pupil · Peak rating 1368 |
 | 🧩 **LeetCode** | 300+ problems solved |
-| 📊 **NPTEL — Data Analytics with Python** | IIT Roorkee |
 
 ---
 
@@ -233,7 +253,7 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=for-the-badge)
-![Java](https://shields.io)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 </p>
 
 ### Machine Learning & Deep Learning
@@ -255,10 +275,8 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 
 <p align="center">
 
-![ESM-2](https://img.shields.io/badge/ESM--2-0467DF?style=for-the-badge)
 ![AlphaFold](https://img.shields.io/badge/AlphaFold-4285F4?style=for-the-badge)
 ![ProteinGym](https://img.shields.io/badge/ProteinGym-6A1B9A?style=for-the-badge)
-![PyDESeq2](https://img.shields.io/badge/PyDESeq2-3776AB?style=for-the-badge)
 ![Biopython](https://img.shields.io/badge/Biopython-009688?style=for-the-badge)
 ![SimpleITK](https://img.shields.io/badge/SimpleITK-0078D4?style=for-the-badge)
 ![VoxelMorph](https://img.shields.io/badge/VoxelMorph-512DA8?style=for-the-badge)
@@ -272,8 +290,6 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![RAG](https://img.shields.io/badge/Retrieval_Augmented_Generation-673AB7?style=for-the-badge)
 
 </p>
@@ -285,7 +301,6 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=for-the-badge)
 </p>
 
 ### Cloud, DevOps & MLOps
@@ -316,20 +331,6 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 
 ---
 
-## 🎯 Research & Engineering Interests
-
-| Domain | Focus Areas |
-|:---|:---|
-| **AI for Science** | Protein language models, mutation fitness prediction, computational genomics, biomarker discovery |
-| **Medical AI** | 3D medical image registration, multimodal learning, interpretable machine learning |
-| **Deep Learning** | CNNs, transformers, spatial transformer networks, efficient GPU training |
-| **Generative AI** | RAG, agentic systems, semantic retrieval, grounded responses, voice agents |
-| **ML Engineering** | Real-time inference, model monitoring, data drift, distributed pipelines |
-| **Applied Machine Learning** | Feature engineering, statistical modeling, gradient boosting, time-series forecasting |
-| **Software Engineering** | REST APIs, asynchronous processing, event-driven architecture, testing, CI/CD |
-
----
-
 ## 📊 GitHub Analytics
 
 <div align="center">
@@ -338,11 +339,11 @@ Machine learning, statistical analysis, feature engineering, supervised and unsu
 
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=stackSentinel-32&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
 
-<br/>
+<br />
 
 <img width="70%" src="https://streak-stats.demolab.com?user=stackSentinel-32&theme=github-dark-blue&hide_border=true" />
 
-<br/>
+<br />
 
 <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=stackSentinel-32&theme=github-compact&hide_border=true&area=true" />
 
@@ -360,11 +361,11 @@ That curiosity is what draws me toward mathematics, biology, intelligent systems
 
 ### "The equation of attachment has invisible variables."
 
-<br/>
+<br />
 
 **Always learning. Always experimenting. Always building.**
 
-<br/>
+<br />
 
 [![Let's Connect](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/piyush-madheshiya-62aa78340/)
 
